@@ -1,0 +1,330 @@
+{
+  "matches": [
+    {
+      "match id": "CSK_M001",
+      "date": "22-Mar-2024",
+      "opponent": "RCB",
+      "venue": "Chennai",
+      "csk score": "176/4",
+      "opponent score": "173/6",
+      "winner": "CSK"
+    },
+    {
+      "match id": "CSK_M002",
+      "date": "01-Apr-2024",
+      "opponent": "DC",
+      "venue": "Visakhapatnam",
+      "csk score": "171/6",
+      "opponent score": "191/5",
+      "winner": "DC"
+    },
+    {
+      "match id": "CSK_M003",
+      "date": "05-Apr-2025",
+      "opponent": "MI",
+      "venue": "Mumbai",
+      "csk score": "180/7",
+      "opponent score": "177/9",
+      "winner": "CSK"
+    },
+    {
+      "player": "Ruturaj Gaikwad",
+      "match id": "CSK_M001",
+      "runs": "67",
+      "balls": "45",
+      "fours": "8",
+      "sixes": "2",
+      "strike rate": "148.88"
+    },
+    {
+      "player": "MS Dhoni",
+      "match id": "CSK_M003",
+      "runs": "28",
+      "balls": "12",
+      "fours": "3",
+      "sixes": "2",
+      "strike rate": "233.33"
+    },
+    {
+      "player": "Deepak Chahar",
+      "match id": "CSK_M001",
+      "overs": "4",
+      "runs": "29",
+      "wickets": "2",
+      "economy": "7.25"
+    },
+    {
+      "player": "Pathirana",
+      "match id": "CSK_M003",
+      "overs": "4",
+      "runs": "24",
+      "wickets": "3",
+      "economy": "6.00"
+    },
+    {
+      "match id": "CSK_M001",
+      "over": "18",
+      "ball": "4",
+      "batsman": "Dhoni",
+      "bowler": "Siraj",
+      "runs": "6",
+      "wicket": "No"
+    },
+    {
+      "match id": "CSK_M003",
+      "over": "19",
+      "ball": "2",
+      "batsman": "Jadeja",
+      "bowler": "Bumrah",
+      "runs": "4",
+      "wicket": "No"
+    }
+  ],
+  "players": [
+    {
+      "team name": "Chennai Super Kings",
+      "captain": "Ruturaj Gaikwad",
+      "coach": "Stephen Fleming",
+      "home ground": "MA Chidambaram Stadium, Chennai"
+    },
+    {
+      "player id": "CSK001",
+      "player name": "MS Dhoni",
+      "role": "Wicketkeeper Batter",
+      "nationality": "India"
+    },
+    {
+      "player id": "CSK002",
+      "player name": "Ruturaj Gaikwad",
+      "role": "Batter",
+      "nationality": "India"
+    },
+    {
+      "player id": "CSK003",
+      "player name": "Ravindra Jadeja",
+      "role": "All-rounder",
+      "nationality": "India"
+    },
+    {
+      "player id": "CSK004",
+      "player name": "Deepak Chahar",
+      "role": "Bowler",
+      "nationality": "India"
+    },
+    {
+      "player id": "CSK005",
+      "player name": "Moeen Ali",
+      "role": "All-rounder",
+      "nationality": "England"
+    },
+    {
+      "player id": "CSK006",
+      "player name": "Matheesha Pathirana",
+      "role": "Bowler",
+      "nationality": "Sri Lanka"
+    }
+  ],
+  "stats": [],
+  "raw_text": "IPL 2024–2025 Chennai Super Kings (CSK)\nComplete Dataset\nTeam Information\nTeam Name Captain Coach Home Ground\nChennai Super Kings Ruturaj Gaikwad Stephen Fleming MA Chidambaram Stadium, Chennai\n\nCSK Squad (2024–2025)\nPlayer ID Player Name Role Nationality\nCSK001 MS Dhoni Wicketkeeper Batter India\nCSK002 Ruturaj Gaikwad Batter India\nCSK003 Ravindra Jadeja All-rounder India\nCSK004 Deepak Chahar Bowler India\nCSK005 Moeen Ali All-rounder England\nCSK006 Matheesha Pathirana Bowler Sri Lanka\n\nCSK Match Details\nMatch ID Date Opponent Venue CSK Score Opponent Score Winner\nCSK_M001 22-Mar-2024 RCB Chennai 176/4 173/6 CSK\nCSK_M002 01-Apr-2024 DC Visakhapatnam 171/6 191/5 DC\nCSK_M003 05-Apr-2025 MI Mumbai 180/7 177/9 CSK\n\nCSK Batting Statistics\nPlayer Match ID Runs Balls Fours Sixes Strike Rate\nRuturaj Gaikwad CSK_M001 67 45 8 2 148.88\nMS Dhoni CSK_M003 28 12 3 2 233.33\n\nCSK Bowling Statistics\nPlayer Match ID Overs Runs Wickets Economy\nDeepak Chahar CSK_M001 4 29 2 7.25\nPathirana CSK_M003 4 24 3 6.00\n\nCSK Ball-by-Ball Sample\nMatch ID Over Ball Batsman Bowler Runs Wicket\nCSK_M001 18 4 Dhoni Siraj 6 No\nCSK_M003 19 2 Jadeja Bumrah 4 No",
+  "tables": [
+    {
+      "page": 1,
+      "rows": [
+        [
+          "Team Name",
+          "Captain",
+          "Coach",
+          "Home Ground"
+        ],
+        [
+          "Chennai Super Kings",
+          "Ruturaj Gaikwad",
+          "Stephen Fleming",
+          "MA Chidambaram Stadium, Chennai"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "rows": [
+        [
+          "Player ID",
+          "Player Name",
+          "Role",
+          "Nationality"
+        ],
+        [
+          "CSK001",
+          "MS Dhoni",
+          "Wicketkeeper Batter",
+          "India"
+        ],
+        [
+          "CSK002",
+          "Ruturaj Gaikwad",
+          "Batter",
+          "India"
+        ],
+        [
+          "CSK003",
+          "Ravindra Jadeja",
+          "All-rounder",
+          "India"
+        ],
+        [
+          "CSK004",
+          "Deepak Chahar",
+          "Bowler",
+          "India"
+        ],
+        [
+          "CSK005",
+          "Moeen Ali",
+          "All-rounder",
+          "England"
+        ],
+        [
+          "CSK006",
+          "Matheesha Pathirana",
+          "Bowler",
+          "Sri Lanka"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "rows": [
+        [
+          "Match ID",
+          "Date",
+          "Opponent",
+          "Venue",
+          "CSK Score",
+          "Opponent Score",
+          "Winner"
+        ],
+        [
+          "CSK_M001",
+          "22-Mar-2024",
+          "RCB",
+          "Chennai",
+          "176/4",
+          "173/6",
+          "CSK"
+        ],
+        [
+          "CSK_M002",
+          "01-Apr-2024",
+          "DC",
+          "Visakhapatnam",
+          "171/6",
+          "191/5",
+          "DC"
+        ],
+        [
+          "CSK_M003",
+          "05-Apr-2025",
+          "MI",
+          "Mumbai",
+          "180/7",
+          "177/9",
+          "CSK"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "rows": [
+        [
+          "Player",
+          "Match ID",
+          "Runs",
+          "Balls",
+          "Fours",
+          "Sixes",
+          "Strike Rate"
+        ],
+        [
+          "Ruturaj Gaikwad",
+          "CSK_M001",
+          "67",
+          "45",
+          "8",
+          "2",
+          "148.88"
+        ],
+        [
+          "MS Dhoni",
+          "CSK_M003",
+          "28",
+          "12",
+          "3",
+          "2",
+          "233.33"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "rows": [
+        [
+          "Player",
+          "Match ID",
+          "Overs",
+          "Runs",
+          "Wickets",
+          "Economy"
+        ],
+        [
+          "Deepak Chahar",
+          "CSK_M001",
+          "4",
+          "29",
+          "2",
+          "7.25"
+        ],
+        [
+          "Pathirana",
+          "CSK_M003",
+          "4",
+          "24",
+          "3",
+          "6.00"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "rows": [
+        [
+          "Match ID",
+          "Over",
+          "Ball",
+          "Batsman",
+          "Bowler",
+          "Runs",
+          "Wicket"
+        ],
+        [
+          "CSK_M001",
+          "18",
+          "4",
+          "Dhoni",
+          "Siraj",
+          "6",
+          "No"
+        ],
+        [
+          "CSK_M003",
+          "19",
+          "2",
+          "Jadeja",
+          "Bumrah",
+          "4",
+          "No"
+        ]
+      ]
+    }
+  ],
+  "summary": "IPL 2024-2025 CSK dataset: 6 pages, 6 tables."
+}

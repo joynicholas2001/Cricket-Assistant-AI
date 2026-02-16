@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Recommendation Chatbot 🏏</title>
+    <meta name="description"
+        content="Your friendly AI-powered cricket assistant for discovering matches, players, and cricket content">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">🏏 Cricket Assistant AI</h1>
+                <p class="tagline">Your friendly guide to cricket & entertainment</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="chat-container">
+                <div class="messages" id="messages">
+                    <div class="message assistant-message">
+                        <div class="message-content">
+                            <p>👋 Hi! I'm your Cricket Assistant Chatbot!</p>
+                            <ul>
+                                <li>🏏 Cricket-themed interface</li>
+                                <li>💬 Ask me anything about cricket</li>
+                                <li>⚡ Quick and friendly responses</li>
+                                <li>🎯 Here to help with cricket queries</li>
+                            </ul>
+                            <p>What would you like to know about cricket?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+                    <button class="quick-btn" data-query="Hello">👋 Say Hello</button>
+                    <button class="quick-btn" data-query="Help">❓ Help</button>
+                    <button class="quick-btn" data-query="CSK match results">🏆 Match Results</button>
+                    <button class="quick-btn" data-query="Who is in the CSK squad?">👥 Squad</button>
+                    <button class="quick-btn" data-query="Batting stats">🏏 Batting</button>
+                    <button class="quick-btn" data-query="Bowling stats">🎯 Bowling</button>
+                </div>
+
+                <div class="input-container">
+                    <input type="text" id="userInput" class="chat-input" placeholder="Ask me anything about cricket..."
+                        autocomplete="off">
+                    <button id="sendBtn" class="send-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
